@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:f59e0b&height=210&section=header&text=Raushan%20Raj&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Full-Stack%20%26%20Creative%203D%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Raushan Raj Banner"/>
+<!-- Custom Hosted SVG Banner (Zero external dependency!) -->
+<img src="./banner.svg" width="100%" alt="Raushan Raj Banner"/>
 
 <!-- Animated Typing Subtitle -->
 <a href="https://git.io/typing-svg">
@@ -150,4 +150,4 @@
 <br/>
 
 <!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f59e0b,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="Footer Wave"/>
+<img src="./footer.svg" width="100%" alt="Footer Wave"/>
