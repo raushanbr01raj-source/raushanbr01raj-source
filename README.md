@@ -139,8 +139,8 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=raushanbr01raj-source&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f59e0b&icon_color=f59e0b&text_color=e2e8f0" alt="Raushan Raj GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raushanbr01raj-source&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f59e0b&text_color=e2e8f0" alt="Top Languages"/>
+  <img height="175" src="./stats.svg" alt="Raushan Raj GitHub Stats"/>
+  <img height="175" src="./langs.svg" alt="Top Languages"/>
 </div>
 
 <div align="center">
