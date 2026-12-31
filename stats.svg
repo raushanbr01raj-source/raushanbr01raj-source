@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 185" width="430" height="185">
+  <rect width="430" height="185" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="26" y="38" fill="#f59e0b" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">Raushan Raj's GitHub Stats</text>
+
+  <g font-family="'Segoe UI', system-ui, sans-serif" font-size="14" fill="#cbd5e1">
+    <text x="26" y="76">Public Repositories</text>
+    <text x="26" y="108">Deployed Live Apps</text>
+    <text x="26" y="140">Followers / Following</text>
+    <text x="26" y="168" fill="#94a3b8" font-size="12">B.Tech CSE  &#183;  GNIOT, Greater Noida</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" font-weight="700" text-anchor="end">
+    <text x="398" y="76" fill="#f8fafc">6</text>
+    <text x="398" y="108" fill="#38bdf8">5</text>
+    <text x="398" y="140" fill="#f8fafc">1 / 1</text>
+  </g>
+
+  <!-- Subtle accent bar -->
+  <rect x="26" y="50" width="60" height="2.5" rx="1.25" fill="#f59e0b"/>
+</svg>
